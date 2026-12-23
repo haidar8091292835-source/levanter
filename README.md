@@ -278,7 +278,7 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
    BRAINSHOP=159501,6pq8dPiYt7PdqHz3
    MAX_UPLOAD=200
    REJECT_CALL=false
-   SUDO=989876543210
+   SUDO=91809129235
    TZ=Asia/Kolkata
    VPS=true
    AUTO_STATUS_VIEW=true
